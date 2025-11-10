@@ -1,4 +1,4 @@
-const BusServices = require("../models/busservice");
+const BusServices = require("../models/busService");
 module.exports.getBusService = async (req, res) => {
   const getData = await BusServices.find({});
   //console.log("get data:", getData);

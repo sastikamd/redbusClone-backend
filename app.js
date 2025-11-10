@@ -48,7 +48,7 @@ app.use(routeRoutes);
 const bookingHireRoutes = require("./routes/bookinghire");
 app.use(bookingHireRoutes);
 
-const busServiceRoutes = require("./routes/busservice");
+const busServiceRoutes = require("./routes/buservice");
 app.use(busServiceRoutes);
 
 const connect = () => {
